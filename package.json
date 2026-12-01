@@ -1223,7 +1223,7 @@
     "images": "node scripts/capture-readme-images.mjs"
   },
   "dependencies": {
-    "unbash": "6.0.3"
+    "unbash": "6.0.5"
   },
   "devDependencies": {
     "@codemirror/commands": "6.11.1",
